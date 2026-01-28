@@ -11,10 +11,6 @@ that launches the **DevUI** for interactive testing.
 - A tiny CLI runner in `app/cli.py`
 - Configuration in `.env.example`
 
-## Documentation
-
-See [docs/README.md](docs/README.md) for architecture diagrams, state flows, and project reference material.
-
 ## Prerequisites
 
 - Python 3.10+
